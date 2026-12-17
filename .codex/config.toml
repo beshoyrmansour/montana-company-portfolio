@@ -1,0 +1,19 @@
+[shell_environment_policy]
+inherit = "core"
+
+[shell_environment_policy.set]
+ANTHROPIC_BASE_URL = "http://127.0.0.1:4000"
+ANTHROPIC_AUTH_TOKEN = "sk--IieL7qvlG2hY9xEm8fYzQ"
+ANTHROPIC_MODEL = "local-coder"
+ANTHROPIC_SMALL_FAST_MODEL = "local-utility"
+CLAUDE_CODE_ENABLE_GATEWAY_MODEL_DISCOVERY = "1"
+
+[mcp_servers.context7]
+command = "npx"
+args = [
+    "-y",
+    "@upstash/context7-mcp",
+]
+
+[mcp_servers.vercel]
+url = "https://mcp.vercel.com"
