@@ -288,6 +288,17 @@
       "related_bugs": ["bug-005"],
       "occurrences": 1,
       "last_seen": "2026-07-12T17:50:23Z"
+    },
+    {
+      "id": "bug-025",
+      "timestamp": "2026-12-17T10:39:25Z",
+      "error_message": "Playwright Chromium bootstrap_check_in MachPortRendezvousServer: Permission denied (1100)",
+      "file": "playwright.config.ts",
+      "root_cause": "The restricted macOS execution sandbox blocked Chromium process registration before browser tests ran.",
+      "fix": "Run the existing local Playwright checks with approved elevated execution permission; all 34 affected checks passed without application or test changes.",
+      "tags": ["playwright", "macos", "sandbox", "verification"],
+      "occurrences": 1,
+      "last_seen": "2026-12-17T10:39:25Z"
     }
   ]
 }

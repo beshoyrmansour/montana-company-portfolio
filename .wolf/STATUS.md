@@ -5,69 +5,19 @@ budget_tokens: 1000
 
 # STATUS — montana-web
 
-> Single source of truth for resuming work. Read this FIRST when starting a session.
-> Update this file at the end of every work phase so the next `/clear` resumes in 1 read.
-> Last updated: 2026-09-30
+Updated: 2026-12-17
 
----
+## Completed
 
-## ✅ Done
+- Upgraded Next.js 16.4.2 to exactly 16.5.3 in the current checkout, with matching eslint-config-next and @next/bundle-analyzer; npm lockfile updated.
+- Set experimental.agentUpgrade to security; confirmed support in the installed target and the built config. Other config and React versions preserved.
+- Duplicate checks: checkout, local/all cached branch history, live remote refs, GitHub commits and open PRs showed no equivalent work. Git fetch was sandbox-blocked; read-only remote queries confirmed cached refs were current.
+- Verified on Node 24.22.1: production build (591 pages), typecheck, lint (0 errors, 11 warnings), 11 unit tests, content/routes/SEO validation, and 38 Playwright desktop/mobile checks.
+- npm audit --omit=dev --audit-level=high: 0 vulnerabilities. Next.js 16.5.3 advisory lookup: empty. Full audit: 11 findings in unchanged dev dependencies, including 2 critical; outside this Next.js upgrade scope.
 
-<!-- Move items here from "🚀 Next phase" when finished. Group by area. -->
+## Execution notes
 
-- (nothing yet — fill in as work completes)
-
----
-
-## 🚀 Next phase
-
-**Goal:** _<what we're building next, in 1 sentence>_
-
-### Acceptance criteria
-
-1. _<concrete user-visible outcome>_
-2. _<...>_
-
-### Files to create / edit
-
-| Type | File              | Content        |
-| ---- | ----------------- | -------------- |
-| new  | `path/to/file.ts` | _what it does_ |
-
-### Closed decisions
-
-- _<choice + reasoning>_
-
-### Open decisions
-
-- _<question to ask the user before coding>_
-
----
-
-## 📁 Active architecture
-
-- **Stack:** _<frameworks, libraries, runtime>_
-- **Key tables / modules:** _<list>_
-- **Patterns:** _<conventions enforced project-wide>_
-
----
-
-## ⚠️ External blockers (don't block coding)
-
-- _<env vars, secrets, external accounts, manual steps>_
-
----
-
-## 🔧 Useful commands
-
-```bash
-# add the most-used commands here so the next session has them ready
-```
-
----
-
-## 📚 References (read IF needed)
-
-- `.wolf/cerebrum.md` — User Preferences + Do-Not-Repeat + Decision Log
-- `.wolf/anatomy.md` — token-efficient file index
-- `.wolf/buglog.json` — known bugs + fixes
+- npm uses a writable temporary cache at /private/tmp/montana-next-upgrade-npm-cache because the sandbox cannot write the default cache.
+- Chromium initially failed before running browser tests due to the macOS sandbox. Retried only the 34 failed browser checks with approved execution permission; all passed. The 4 HTTP-only checks had already passed.
+- Local application commit: dc90b51 (three upgrade files only). Commit hooks preserved the verified file hashes. OpenWolf handoff/log changes remain local.
+- No codemods, major migration, deployment, or remote publication. The verification server has been stopped; the requested success-report command was run exactly once and exited 0.
