@@ -31,7 +31,7 @@
      │ BRAND — accent palette (editorial)          │
      ╰─────────────────────────────────────────────╯ */
 
-  --color-accent: #b86a3e; /* warm terracotta — editorial accent */
+  --color-accent: #93502b; /* terracotta with AA contrast on warm surfaces */
   --color-accent-soft: #f0dcc8;
   --color-gold: #b8924d; /* aged brass — sparingly on dividers */
   --color-lime: #6fa84d;
@@ -61,7 +61,7 @@
 
   --color-text: #1f2620;
   --color-text-muted: #5c6259;
-  --color-text-subtle: #8c8f86;
+  --color-text-subtle: #62665d;
   --color-text-inverse: #fcfaf5;
   --color-text-on-brand: #ffffff;
   --color-text-link: var(--color-brand-primary);
@@ -127,10 +127,4 @@
   --decoration-greeting-fg: inherit;
 }
 
-/* Verified WCAG AA pairings:
- *   text on surface:                  ~13.4:1  AAA
- *   text-muted on surface:             ~6.9:1  AAA
- *   brand-primary-fg on brand-primary: ~7.0:1  AAA
- *   accent (terracotta) on surface:    ~4.7:1  AA
- *   text on surface-deep:             ~14.6:1  AAA
- */
+/* Small text and accent colors must retain AA contrast on the light surfaces. */

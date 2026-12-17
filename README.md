@@ -108,7 +108,7 @@ Step-by-step: [docs/how-to/deploy-to-vercel.md](docs/how-to/deploy-to-vercel.md)
 
 Proprietary — all rights reserved by United Co. for Food Industries.
 
-## Dependency maintenance (October 2026)
+## Dependency maintenance (December 2026)
 
 Runtime: Node 24 LTS (`.nvmrc`, package engines, GitHub Actions, and Vercel). Dependencies are pinned in `package.json` and `package-lock.json`; use `npm ci`.
 
@@ -116,4 +116,4 @@ The upgrade follows the official [Next.js 16 guide](https://nextjs.org/docs/app/
 
 TypeScript is upgraded to 6.0, the newest major supported by typescript-eslint; TypeScript 7 is outside its declared support range. ESLint stays on 9 because eslint-plugin-react does not declare ESLint 10 support. Node types match production Node 24. Recheck peer support before upgrading these majors.
 
-`npm audit --omit=dev` reports no production vulnerabilities. The full audit still reports the unpatched `braces` dependency chain through Next.js's ESLint plugin; do not accept npm's suggested downgrade to Next.js 14 lint configuration.
+As of 2026-12-17, `npm audit` reports **zero vulnerabilities**, including development dependencies. Next.js is pinned to 16.5.3 with matching lint configuration and bundle analyzer. See [the website health report](HEALTH-REPORT.md) for tested versions, compatibility holds, browser coverage, and remaining limits.

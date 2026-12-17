@@ -1,10 +1,6 @@
 /**
- * Master logo — actual PNG from /public/images/logo/montana-logo.png
- * Aspect ratio: 1626 × 830  ≈  1.96 : 1
- *
+ * Web-sized copy of the master logo, preserving its aspect ratio.
  * Sized via the `className` prop (height controls the layout; width is auto).
- * Rendered as <img> (not next/image) because static export disables runtime
- * optimization and we already ship the PNG at print-grade resolution.
  */
 interface LogoProps {
   className?: string;
@@ -20,10 +16,10 @@ export function Logo({ className, inverse, alt = 'Montana', decorative }: LogoPr
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      src="/images/logo/montana-logo.png"
+      src="/images/logo/montana-logo.webp"
       alt={decorative ? '' : alt}
-      width={1626}
-      height={830}
+      width={384}
+      height={196}
       className={className}
       decoding="async"
       fetchPriority="high"

@@ -8,7 +8,14 @@ import path from 'path';
 import { siteSchema } from '../src/schemas/site';
 import { productSchema } from '../src/schemas/product';
 import { newsArticleSchema } from '../src/schemas/news';
-import { homePageSchema, aboutPageSchema, contactPageSchema } from '../src/schemas/page';
+import {
+  homePageSchema,
+  aboutPageSchema,
+  contactPageSchema,
+  catalogPageSchema,
+  marketsPageSchema,
+  newsPageSchema,
+} from '../src/schemas/page';
 import { marketsSchema } from '../src/schemas/markets';
 import type { z } from 'zod';
 
@@ -71,6 +78,9 @@ async function main() {
   await validate('pages/home.json', homePageSchema);
   await validate('pages/about.json', aboutPageSchema);
   await validate('pages/contact.json', contactPageSchema);
+  await validate('pages/catalog.json', catalogPageSchema);
+  await validate('pages/markets.json', marketsPageSchema);
+  await validate('pages/news.json', newsPageSchema);
 
   // Products — filename stem must equal the `slug` field so generateStaticParams
   // (which uses the filename) agrees with every Link href (which uses product.slug).

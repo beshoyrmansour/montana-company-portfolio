@@ -109,12 +109,7 @@ export function SeasonalCalendar({ months, locale, title, caption }: SeasonalCal
                   active ? 'bg-brand-primary text-brand-primary-fg' : 'bg-surface text-text-subtle',
                 )}
               >
-                <span
-                  className={cn(
-                    'text-caption font-semibold tracking-wider uppercase',
-                    active ? 'opacity-90' : 'opacity-70',
-                  )}
-                >
+                <span className={cn('text-caption font-semibold tracking-wider uppercase')}>
                   {MONTH_LABELS[locale][m]}
                 </span>
                 <span

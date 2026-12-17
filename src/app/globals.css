@@ -2331,7 +2331,7 @@ html.is-scrolled .site-logo {
   font-weight: 600;
   letter-spacing: var(--tracking-caps);
   text-transform: uppercase;
-  color: var(--region-color);
+  color: var(--color-text-muted);
   display: inline-flex;
   align-items: center;
   gap: var(--space-2);
@@ -2372,7 +2372,7 @@ html.is-scrolled .site-logo {
   font-family: var(--font-sans);
   font-size: var(--text-eyebrow);
   font-weight: 700;
-  color: var(--region-color);
+  color: var(--color-text-muted);
   background: transparent;
   border: 1px solid var(--region-color);
 }
@@ -2386,7 +2386,7 @@ html.is-scrolled .site-logo {
   gap: var(--space-2);
   font-size: var(--text-body-sm);
   font-weight: 600;
-  color: var(--region-color);
+  color: var(--color-text-muted);
   text-align: start;
   width: 100%;
   background: transparent;

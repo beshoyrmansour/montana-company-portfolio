@@ -140,7 +140,6 @@ export async function GET(_req: NextRequest): Promise<Response> {
     }>) {
       for (const country of region.countries) {
         const countryName = country.name?.en ?? country.iso;
-        const regionName = region.name?.en ?? region.id;
         lines.push(
           `## Frozen food export to ${countryName} — Montana Frozen Foods ships IQF frozen vegetables, fruits, and specialties to ${countryName}. BRCGS and ISO 22000 certified Egyptian supplier. Lead time: available from Qalyub facility.\n`,
           `[/${defaultLocale}/export/${country.iso.toLowerCase()}](${`/${defaultLocale}/export/${country.iso.toLowerCase()}`})`,

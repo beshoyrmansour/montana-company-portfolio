@@ -259,7 +259,8 @@
       "name": {
         "en": "Montana",
         "ar": "مونتانا",
-        "fr": "Montana"
+        "fr": "Montana",
+        "de": "Montana"
       },
       "role": {
         "en": "Family-owned · Since 1985",
@@ -372,7 +373,8 @@
       "em": {
         "en": "Maamoun Brothers Group.",
         "ar": "مجموعة إخوان مأمون.",
-        "fr": "le Groupe Maamoun Brothers."
+        "fr": "le Groupe Maamoun Brothers.",
+        "de": "Maamoun Brothers Group."
       }
     },
     "body": {

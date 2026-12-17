@@ -685,3 +685,13 @@
 | ---- | ------ | ------- | ------- | ------- |
 
 | 12:39 | Upgrade Next.js 16.4.2 to 16.5.3 and set security agent policy | package.json, package-lock.json, next.config.ts | Build/typecheck/lint, 11 unit tests, 38 browser checks passed; production audit clean; 11 existing dev audit findings remain; app commit dc90b51; success telemetry sent once (exit 0) | ~0 |
+
+## Session: 2026-12-17 — dependency and website health
+
+| Action                                                                       | Outcome                                                                                                                                                          |
+| ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Update all compatible direct dependencies and resolve transitive advisories  | 20 direct updates plus @swc/helpers; full npm audit 11 to 0; intentional ESLint/TypeScript/Node-type holds documented                                            |
+| Repair discovered content, SEO, accessibility and test configuration defects | German body preserved, all page schemas validated, corrected JSON-LD, strict lint with zero warnings, 24 axe cases clean                                         |
+| Optimize homepage payload and fix AI-discovery route shadowing               | WebP images/logo, font glyph/axis optimization, image loading priorities; mobile performance 70 to 88, desktop 95 to 100; llms route regression added            |
+| Verify final checkout                                                        | 14 unit tests, 44 desktop/mobile checks, 591-page build, 320-page crawl pass; screenshots inspected; local changes uncommitted and not deployed                  |
+| Record acceptance limits                                                     | Mobile LCP 3.9s; some hardcoded English UI remains on localized routes; no real email/physical-device/Safari/Firefox acceptance; full report in HEALTH-REPORT.md |

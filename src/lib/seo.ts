@@ -271,7 +271,7 @@ export function productJsonLd(product: Product, locale: Locale): JsonLd {
   const priceRange = product.seo?.priceRange;
   const base: Record<string, unknown> = {
     '@context': 'https://schema.org',
-    '@type': 'Product',
+    '@type': product.varieties.length > 0 ? 'ProductGroup' : 'Product',
     '@id': `${BASE_URL}/${locale}/catalog/${product.slug}#product`,
     name: pick(product.name, locale) ?? product.slug,
     description: pick(product.description, locale) ?? pick(product.shortDescription, locale),
@@ -306,9 +306,9 @@ export function productJsonLd(product: Product, locale: Locale): JsonLd {
     };
   }
 
-  // hasVariation — each listed variety becomes a Product sub-entity.
+  // Schema.org represents a product's varieties as members of a ProductGroup.
   if (product.varieties.length > 0) {
-    base['hasVariation'] = product.varieties.map((v) => ({
+    base['hasVariant'] = product.varieties.map((v) => ({
       '@type': 'Product',
       name: pick(v.name, locale),
     }));
@@ -324,9 +324,7 @@ export function productJsonLd(product: Product, locale: Locale): JsonLd {
 export function newsArticleJsonLd(article: NewsArticle, locale: Locale, siteName: string): JsonLd {
   const url = `${BASE_URL}/${locale}/news/${article.slug}`;
 
-  // Build the author entity — prefer a named Person with profile when available (E-E-A-T signal).
-  // Google's March 2026 Core Update elevated Experience above all E-E-A-T pillars and made author
-  // attribution a ranking factor across ALL verticals (~73% of top-10 post-update have author credentials).
+  // Current bylines and bios identify departments, not individual people.
   const authorBio = article.authorBio;
   // Fallback author = Organization. Only reuse the canonical #organization @id
   // when the byline IS the brand; a named dept/person must not override that node.
@@ -336,11 +334,11 @@ export function newsArticleJsonLd(article: NewsArticle, locale: Locale, siteName
       : { '@type': 'Organization', name: article.author };
   if (authorBio) {
     authorEntity = {
-      '@type': 'Person',
+      '@type': 'Organization',
       name: pick(authorBio.name, locale) ?? article.author,
-      jobTitle: pick(authorBio.title, locale),
+      description: pick(authorBio.title, locale),
       ...(authorBio.profileUrl ? { url: authorBio.profileUrl } : {}),
-      affiliation: { '@type': 'Organization', name: siteName, '@id': `${BASE_URL}/#organization` },
+      parentOrganization: { '@id': `${BASE_URL}/#organization` },
     };
   }
 

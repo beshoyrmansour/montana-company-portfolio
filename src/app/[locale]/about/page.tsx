@@ -352,7 +352,8 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
                         // eslint-disable-next-line @next/next/no-img-element
                         <img
                           className="cert-card-logo"
-                          src={logo}
+                          {...logo}
+                          loading="lazy"
                           alt={`${c.name} certification logo`}
                         />
                       ) : (

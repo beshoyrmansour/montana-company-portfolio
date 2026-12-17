@@ -106,7 +106,7 @@ export async function Header({ locale, pathname = '' }: HeaderProps) {
             {phoneHref && (
               <a
                 href={`tel:${phoneHref}`}
-                aria-label={t('callUs')}
+                aria-label={`${t('callUs')}: ${phone}`}
                 title={t('callUs')}
                 className="border-border bg-surface-elevated hover:border-brand-primary text-text-muted hover:text-text hidden h-10 items-center gap-2 rounded-full border px-3 transition-colors md:flex"
               >
@@ -118,7 +118,7 @@ export async function Header({ locale, pathname = '' }: HeaderProps) {
             )}
             <a
               href={`mailto:${email}`}
-              aria-label={t('emailUs')}
+              aria-label={`${t('emailUs')}: ${email}`}
               title={t('emailUs')}
               className="border-border bg-surface-elevated hover:border-brand-primary text-text-muted hover:text-text hidden h-10 items-center gap-2 rounded-full border px-3 transition-colors md:flex"
             >
@@ -132,7 +132,7 @@ export async function Header({ locale, pathname = '' }: HeaderProps) {
                 Pure-CSS <details> trigger so this stays a server component. */}
             <details className="group relative">
               <summary
-                aria-label={t('language')}
+                aria-label={`${t('language')}: ${locale.toUpperCase()}`}
                 className="border-border bg-surface-elevated hover:border-brand-primary flex h-10 cursor-pointer list-none items-center gap-2 rounded-full border px-4 transition-colors [&::-webkit-details-marker]:hidden"
               >
                 <Globe className="h-4 w-4 opacity-70" aria-hidden />

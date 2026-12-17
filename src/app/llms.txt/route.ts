@@ -5,10 +5,6 @@
  * deployment and always links to the latest /llms-full.txt.
  */
 
-import { getAvailableLocales } from '@/lib/i18n';
-import { getAllProductSlugs } from '@/lib/content';
-import { STATIC_ROUTES } from '@/lib/routes';
-
 export const dynamic = 'force-static';
 export const revalidate = 3600;
 
@@ -19,7 +15,6 @@ const SITE_SUMMARY = [
 ].join('\n');
 
 export async function GET(): Promise<Response> {
-  const locales = getAvailableLocales();
   const lines: string[] = [SITE_SUMMARY];
 
   // Routes — link to full-content endpoint

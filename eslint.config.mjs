@@ -19,14 +19,11 @@ const eslintConfig = [
       },
     },
     rules: {
-      '@typescript-eslint/no-unused-vars': ['warn', { argsIgnorePattern: '^_', varsIgnorePattern: '^_' }],
+      '@typescript-eslint/no-unused-vars': [
+        'warn',
+        { argsIgnorePattern: '^_', varsIgnorePattern: '^_' },
+      ],
       '@typescript-eslint/consistent-type-imports': 'warn',
-      // react-hooks v6 (bundled with eslint-config-next 16) adds these rules.
-      // They flag intentional, working patterns in this codebase (URL-sync
-      // setState in ContactForm; the latest-ref pattern in MarketsGlobe), so
-      // keep them visible as warnings rather than hard errors. TODO: revisit.
-      'react-hooks/set-state-in-effect': 'warn',
-      'react-hooks/refs': 'warn',
     },
   },
   {

@@ -26,7 +26,7 @@ import {
   breadcrumbJsonLd,
   exportServiceJsonLd,
 } from '@/lib/seo';
-import { pick, getAvailableLocales, defaultLocale, type Locale } from '@/lib/i18n';
+import { pick, getAvailableLocales, type Locale } from '@/lib/i18n';
 import { getFeaturedProducts } from '@/lib/content';
 import marketsData from '@/content/markets.json';
 export const dynamic = 'error';
@@ -73,18 +73,13 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     marketsData as typeof marketsData & { regions: (typeof marketsData)['regions'] }
   ).regions.find((r) => r.id === countryEntry.regionId)!;
 
-  const t = await getTranslations({ locale, namespace: 'product' });
   const countryName = pick(countryEntry.name, locale) ?? countryEntry.iso;
   const regionName = pick(region.name, locale) ?? '';
 
   // SEO title and description are generated with buyer-intent keywords.
-  const seoTitle = `Export Frozen Foods to ${countryName} — Montana Certified Supplier`;
   const seoDescription =
     `Montana exports premium IQF frozen vegetables, fruits, and specialties to ${countryName}. ` +
     `Lead time: ${region.leadTime}. BRCGS and ISO 22000 certified. Contact our export desk for specs and pricing.`;
-
-  // Popular products in the region (derived from region spotlight data).
-  const popularProductSlugs = getRegionPopularProducts(countryEntry.regionId);
 
   return buildPageMetadata({
     locale,
@@ -179,7 +174,7 @@ export default async function CountryExportPage({ params }: PageProps) {
             {region.color && (
               <span
                 className="eyebrow mb-4 inline-block rounded-full px-3 py-1 text-sm font-medium"
-                style={{ background: `${region.color}18`, color: region.color }}
+                style={{ background: `${region.color}18` }}
               >
                 {pick(region.name, locale)} · {region.leadTime}
               </span>
@@ -199,7 +194,7 @@ export default async function CountryExportPage({ params }: PageProps) {
       <Section>
         <Container>
           <div className="mx-auto max-w-4xl">
-            <div className="mb-12 grid gap-6 md:grid-cols-3">
+            <dl className="mb-12 grid gap-6 md:grid-cols-3">
               <div className="export-detail-card bg-surface-muted rounded-xl p-4">
                 <dt className="text-body-sm text-text-subtle mb-1 font-medium">Lead Time</dt>
                 <dd className="text-display-md text-brand-primary font-semibold">
@@ -214,9 +209,11 @@ export default async function CountryExportPage({ params }: PageProps) {
               </div>
               <div className="export-detail-card bg-surface-muted rounded-xl p-4">
                 <dt className="text-body-sm text-text-subtle mb-1 font-medium">Certifications</dt>
-                <dd className="text-body-md font-semibold">BRCGS · ISO 22000 · Halal · U.S. FDA compliance</dd>
+                <dd className="text-body-md font-semibold">
+                  BRCGS · ISO 22000 · Halal · U.S. FDA compliance
+                </dd>
               </div>
-            </div>
+            </dl>
 
             {/* Popular Products in this Market */}
             {popularProducts.length > 0 && (

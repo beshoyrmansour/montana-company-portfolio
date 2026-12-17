@@ -299,6 +299,90 @@
       "tags": ["playwright", "macos", "sandbox", "verification"],
       "occurrences": 1,
       "last_seen": "2026-12-17T10:39:25Z"
+    },
+    {
+      "id": "bug-026",
+      "timestamp": "2026-12-17T12:15:45Z",
+      "error_message": "German article body rendered in English despite body.de content",
+      "file": "src/schemas/news.ts",
+      "root_cause": "The body Zod object omitted de, stripping the existing translation during parse.",
+      "fix": "Accept body.de; add schema and rendered German-article regression tests.",
+      "tags": ["i18n", "zod", "regression"],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-17T12:15:45Z"
+    },
+    {
+      "id": "bug-027",
+      "timestamp": "2026-12-17T12:15:45Z",
+      "error_message": "Three page files skipped the content validation command",
+      "file": "scripts/validate-content.ts",
+      "root_cause": "The validator did not call existing catalog, markets, or news page schemas.",
+      "fix": "Validate all six authored page JSON files.",
+      "tags": ["content", "validation"],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-17T12:15:45Z"
+    },
+    {
+      "id": "bug-028",
+      "timestamp": "2026-12-17T12:15:45Z",
+      "error_message": "Invalid product variant property and department bylines typed as people",
+      "file": "src/lib/seo.ts",
+      "root_cause": "hasVariation is not the Schema.org relationship; current author bios describe departments.",
+      "fix": "Emit ProductGroup/hasVariant and Organization authors; add focused structured-data tests.",
+      "tags": ["seo", "schema"],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-17T12:15:45Z"
+    },
+    {
+      "id": "bug-029",
+      "timestamp": "2026-12-17T12:15:45Z",
+      "error_message": "Fixture imports under @/content resolved under src/content",
+      "file": "vitest.config.mts",
+      "root_cause": "The generic @ alias matched before the more specific aliases.",
+      "fix": "Order @/content and @/messages before @.",
+      "tags": ["vitest", "alias"],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-17T12:15:45Z"
+    },
+    {
+      "id": "bug-030",
+      "timestamp": "2026-12-17T12:15:45Z",
+      "error_message": "Accessibility audit found low contrast, mismatched names, and invalid heading/description-list structure",
+      "file": "src/styles/themes/default.css",
+      "root_cause": "Shared subtle/accent colors were too light; header labels omitted visible text; export dt/dd had no dl; footer skipped headings; hero had six h1 nodes.",
+      "fix": "Repair shared tokens and affected components; keep one active h1; use footer h2 and export dl; verify representative desktop/mobile routes with axe.",
+      "tags": ["accessibility", "contrast", "semantics"],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-17T12:15:45Z"
+    },
+    {
+      "id": "bug-031",
+      "timestamp": "2026-12-17T12:15:45Z",
+      "error_message": "Mobile homepage LCP was 7.6 seconds with about 6 MB transferred",
+      "file": "src/components/sections/HeroCarousel.tsx",
+      "root_cause": "Oversized PNG/JPEG assets, below-fold priority images, full font axes/glyphs, and a print-size logo consumed initial bandwidth.",
+      "fix": "Serve smaller WebP copies; prioritize visible hero; lazy-load below-fold images; subset Latin fonts to supported characters and declared weights.",
+      "tags": ["performance", "images", "fonts"],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-17T12:15:45Z"
+    },
+    {
+      "id": "bug-032",
+      "timestamp": "2026-12-17T12:15:45Z",
+      "error_message": "Lighthouse could not discover links in llms.txt despite a valid route handler",
+      "file": "public/llms.txt",
+      "root_cause": "The public static file shadowed the maintained app/llms.txt route and omitted Markdown links.",
+      "fix": "Delete the duplicate public file and add a request test for the maintained full-content link.",
+      "tags": ["seo", "ai-discovery", "routing"],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-17T12:15:45Z"
     }
   ]
 }

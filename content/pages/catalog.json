@@ -211,7 +211,8 @@
         "label": {
           "en": "PDF",
           "ar": "PDF",
-          "fr": "PDF"
+          "fr": "PDF",
+          "de": "PDF"
         },
         "href": "/docs/Montana-Catalogue.pdf",
         "variant": "on-dark-ghost",

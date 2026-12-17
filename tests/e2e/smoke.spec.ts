@@ -1,6 +1,33 @@
 import { test, expect } from '@playwright/test';
 
 test.describe('smoke tests (static build)', () => {
+  test('carousel keeps one primary heading while changing slides', async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto('/en');
+    const title = page.locator('h1');
+    await expect(title).toHaveCount(1);
+    const first = await title.textContent();
+    await page.getByRole('button', { name: 'Next slide' }).click();
+    await expect(title).toHaveCount(1);
+    await expect(title).not.toHaveText(first!);
+    await page.getByRole('button', { name: 'Previous slide' }).click();
+    await expect(title).toHaveText(first!);
+  });
+
+  test('German article renders its translated body', async ({ page }) => {
+    await page.goto('/de/news/frozen-mango');
+    await expect(page.locator('.prose')).toContainText('Die ägyptische Mango hat eine kurze');
+  });
+
+  test('AI overview exposes the maintained full-content link', async ({ request }) => {
+    const overview = await request.get('/llms.txt');
+    expect(overview.status()).toBe(200);
+    expect(await overview.text()).toContain('[llms-full.txt](/llms-full.txt)');
+    const full = await request.get('/llms-full.txt');
+    expect(full.status()).toBe(200);
+    expect(await full.text()).toContain('Montana');
+  });
+
   test('root path redirects to a locale based on Accept-Language', async ({ page }) => {
     // Default Playwright Accept-Language is en-US,en — should land on /en.
     const res = await page.goto('/');

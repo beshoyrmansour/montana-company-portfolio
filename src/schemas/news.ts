@@ -21,6 +21,7 @@ export const newsArticleSchema = z.object({
     en: z.string().min(1),
     ar: z.string().optional(),
     fr: z.string().optional(),
+    de: z.string().optional(),
   }),
   /** Display author byline (e.g. "Montana", or a person's name). */
   author: z.string(),

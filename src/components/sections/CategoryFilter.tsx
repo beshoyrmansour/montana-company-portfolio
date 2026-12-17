@@ -92,7 +92,7 @@ export function CategoryFilter({ products, locale, labels }: CategoryFilterProps
               <span
                 className={cn(
                   'text-caption rounded-full px-2 py-0.5',
-                  isActive ? 'bg-white/20' : 'bg-surface-muted',
+                  isActive ? 'bg-black/20' : 'bg-surface-muted',
                 )}
               >
                 {cat.count}

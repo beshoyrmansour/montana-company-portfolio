@@ -69,10 +69,10 @@
       "variant": "ghost",
       "external": true
     },
-    "image": "/images/heroes/frozen-strawberry.jpg",
+    "image": "/images/heroes/frozen-strawberry.webp",
     "slides": [
       {
-        "image": "/images/heroes/frozen-strawberry.jpg",
+        "image": "/images/heroes/frozen-strawberry.webp",
         "eyebrow": {
           "en": "Frozen vegetables & fruit · since 1985",
           "ar": "خضراوات وفواكه مجمدة · منذ 1985",
@@ -93,7 +93,7 @@
         }
       },
       {
-        "image": "/images/heroes/frozen-mango.jpg",
+        "image": "/images/heroes/frozen-mango.webp",
         "eyebrow": {
           "en": "Fruit, at peak ripeness",
           "ar": "فاكهة في ذروة نضجها",
@@ -114,7 +114,7 @@
         }
       },
       {
-        "image": "/images/heroes/frozen-broccoli.jpg",
+        "image": "/images/heroes/frozen-broccoli.webp",
         "eyebrow": {
           "en": "Vegetables, individually quick-frozen",
           "ar": "خضراوات بتجميد فوري فردي",
@@ -135,7 +135,7 @@
         }
       },
       {
-        "image": "/images/heroes/frozen-cauliflower.jpg",
+        "image": "/images/heroes/frozen-cauliflower.webp",
         "eyebrow": {
           "en": "Graded and sorted",
           "ar": "مصنّفة ومفروزة",
@@ -156,7 +156,7 @@
         }
       },
       {
-        "image": "/images/heroes/hero-grid.png",
+        "image": "/images/heroes/hero-grid.webp",
         "eyebrow": {
           "en": "Our own farms",
           "ar": "مزارعنا الخاصة",
@@ -177,7 +177,7 @@
         }
       },
       {
-        "image": "/images/facility/floor/floor-06.jpg",
+        "image": "/images/facility/floor/floor-06.webp",
         "eyebrow": {
           "en": "Built for scale",
           "ar": "مبنية للحجم الكبير",
@@ -291,7 +291,7 @@
       "fr": "50 000 m², 35 000 tonnes par an, trois tunnels IQF et trois congélateurs, plus nos propres chambres froides et notre flotte — intégration verticale de la graine à l'expédition.",
       "de": "50.000 m², 35.000 Tonnen pro Jahr, drei IQF- und drei Chargengefrierer sowie eigene Kühlhäuser und Fuhrpark — vertikal integriert vom Saatgut bis zum Versand."
     },
-    "image": "/images/facility/floor/floor-18.jpg",
+    "image": "/images/facility/floor/floor-18.webp",
     "pillars": [
       {
         "title": {
@@ -339,7 +339,8 @@
         "title": {
           "en": "Maamoun Cold Stores",
           "ar": "مخازن مأمون للتبريد",
-          "fr": "Maamoun Cold Stores"
+          "fr": "Maamoun Cold Stores",
+          "de": "Maamoun Cold Stores"
         },
         "description": {
           "en": "Group cold storage keeps the chain unbroken from freezer to port.",
@@ -681,7 +682,8 @@
       "name": {
         "en": "Montana",
         "ar": "مونتانا",
-        "fr": "Montana"
+        "fr": "Montana",
+        "de": "Montana"
       },
       "role": {
         "en": "Family-owned · Since 1985",
@@ -728,7 +730,7 @@
           "de": "Alles angelieferte Gemüse wird gewaschen und für die Verarbeitung vorbereitet."
         },
         "icon": "Sparkles",
-        "image": "/images/facility/floor/floor-08.jpg"
+        "image": "/images/facility/floor/floor-08.webp"
       },
       {
         "label": {
@@ -744,7 +746,7 @@
           "de": "Neueste Technologie in allen Schritten der Verarbeitung und Verpackung."
         },
         "icon": "Factory",
-        "image": "/images/facility/floor/floor-16.jpg"
+        "image": "/images/facility/floor/floor-16.webp"
       },
       {
         "label": {
@@ -760,7 +762,7 @@
           "de": "Das QS-Labor kontrolliert jede Charge regelmäßig."
         },
         "icon": "Microscope",
-        "image": "/images/facility/floor/floor-13.jpg"
+        "image": "/images/facility/floor/floor-13.webp"
       },
       {
         "label": {
@@ -776,7 +778,7 @@
           "de": "Individuelle Optionen für Einzelhandel, Gastronomie und Großgebinde."
         },
         "icon": "Package",
-        "image": "/images/facility/floor/floor-17.jpg"
+        "image": "/images/facility/floor/floor-17.webp"
       },
       {
         "label": {
@@ -792,7 +794,7 @@
           "de": "Kontinuierliche Überwachung der Lebensmittelsicherheit."
         },
         "icon": "ShieldCheck",
-        "image": "/images/facility/floor/floor-09.jpg"
+        "image": "/images/facility/floor/floor-09.webp"
       }
     ]
   },

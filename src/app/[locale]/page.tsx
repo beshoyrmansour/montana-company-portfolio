@@ -202,13 +202,13 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
             {/* Full-bleed edge-to-edge scroll track with a leading inset that rests
              * the first card under the title. Layout lives in `.product-carousel`
              * (globals.css) — it needs a media query for the responsive gutter. */}
-            <div className="product-carousel flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth py-6 [scrollbar-width:none] md:gap-6 [&::-webkit-scrollbar]:hidden">
-              {featured.slice(0, home.featuredProducts.count ?? 8).map((product, idx) => (
+            <div className="product-carousel flex snap-x snap-mandatory [scrollbar-width:none] gap-5 overflow-x-auto scroll-smooth py-6 md:gap-6 [&::-webkit-scrollbar]:hidden">
+              {featured.slice(0, home.featuredProducts.count ?? 8).map((product) => (
                 <div
                   key={product.slug}
                   className="w-[78%] shrink-0 snap-start sm:w-[46%] md:w-[31%] lg:w-[23.5%]"
                 >
-                  <ProductCard product={product} locale={locale} priority={idx < 4} />
+                  <ProductCard product={product} locale={locale} />
                 </div>
               ))}
               {/* "See all" card — last item of the carousel */}
@@ -362,7 +362,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                       {logo ? (
                         <span className="cert-tile-logo">
                           {/* eslint-disable-next-line @next/next/no-img-element */}
-                          <img src={logo} alt={`${c.name} certification logo`} />
+                          <img {...logo} loading="lazy" alt={`${c.name} certification logo`} />
                         </span>
                       ) : (
                         <span className="cert-tile-name">{c.name}</span>

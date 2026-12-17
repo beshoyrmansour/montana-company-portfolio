@@ -124,7 +124,8 @@
         "placeholder": {
           "en": "Maya Hassan",
           "ar": "مايا حسن",
-          "fr": "Maya Hassan"
+          "fr": "Maya Hassan",
+          "de": "Maya Hassan"
         }
       },
       "company": {
@@ -137,7 +138,8 @@
         "placeholder": {
           "en": "Hassan Importers Ltd.",
           "ar": "شركة حسن للاستيراد",
-          "fr": "Hassan Importers Ltd."
+          "fr": "Hassan Importers Ltd.",
+          "de": "Hassan Importers Ltd."
         }
       },
       "email": {
@@ -339,7 +341,8 @@
       "lead": {
         "en": "Qalyub,",
         "ar": "القليوب،",
-        "fr": "Qalyub,"
+        "fr": "Qalyub,",
+        "de": "Qalyub,"
       },
       "em": {
         "en": "Egypt.",
@@ -381,12 +384,14 @@
       "hq": {
         "en": "Qalyub",
         "ar": "القليوب",
-        "fr": "Qalyub"
+        "fr": "Qalyub",
+        "de": "Qalyub"
       },
       "hqSub": {
         "en": "Montana HQ",
         "ar": "مونتانا · المقر",
-        "fr": "Siège Montana"
+        "fr": "Siège Montana",
+        "de": "Montana-Hauptsitz"
       },
       "cairo": {
         "en": "Cairo",
@@ -403,7 +408,8 @@
       "alexandria": {
         "en": "Alexandria",
         "ar": "الإسكندرية",
-        "fr": "Alexandrie"
+        "fr": "Alexandrie",
+        "de": "Alexandria"
       }
     }
   },

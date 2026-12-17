@@ -378,18 +378,18 @@ export async function Footer({ locale }: FooterProps) {
 function FooterCol({ heading, children }: { heading: string; children: React.ReactNode }) {
   return (
     <div>
-      <h4
+      <h2
         style={{
           fontSize: 'var(--text-eyebrow)',
           fontWeight: 600,
           textTransform: 'uppercase',
           letterSpacing: 'var(--tracking-caps)',
-          color: 'var(--ornament-color)',
+          color: 'var(--color-accent)',
           marginBottom: 'var(--space-5)',
         }}
       >
         {heading}
-      </h4>
+      </h2>
       <ul
         style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: 'var(--space-3)' }}
       >

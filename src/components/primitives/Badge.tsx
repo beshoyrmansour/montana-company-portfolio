@@ -14,12 +14,12 @@ interface BadgeProps {
 }
 
 const variantClass: Record<SemanticVariant | FeedbackVariant, string> = {
-  popular: 'bg-brand-orange text-white',
+  popular: 'bg-brand-orange text-black',
   seasonal: 'bg-brand-amber text-text',
   new: 'bg-brand-primary text-brand-primary-fg',
   signature: 'bg-brand-secondary text-brand-secondary-fg',
   'export-only': 'bg-surface-muted text-text-muted border border-border',
-  organic: 'bg-brand-lime text-white',
+  organic: 'bg-brand-primary-subtle text-brand-primary',
   neutral: 'bg-surface-muted text-text border border-border',
   success: 'bg-success-bg text-success border border-success-border',
   warning: 'bg-warning-bg text-warning border border-warning-border',
@@ -36,7 +36,7 @@ export function Badge({ variant = 'neutral', size = 'md', icon, children, classN
   return (
     <span
       className={cn(
-        'inline-flex items-center rounded-full font-semibold uppercase tracking-wider',
+        'inline-flex items-center rounded-full font-semibold tracking-wider uppercase',
         variantClass[variant],
         sizeClass[size],
         className,

@@ -54,7 +54,7 @@ export function HeroCarousel({
   const [paused, setPaused] = useState(false);
   const count = slides.length;
 
-  const go = useCallback((n: number) => setIndex((p) => (n + count) % count), [count]);
+  const go = useCallback((n: number) => setIndex((n + count) % count), [count]);
 
   useEffect(() => {
     if (count <= 1 || paused) return;
@@ -84,7 +84,8 @@ export function HeroCarousel({
               src={s.image}
               alt=""
               fill
-              priority={i === 0}
+              loading={i === 0 ? 'eager' : 'lazy'}
+              fetchPriority={i === 0 ? 'high' : 'low'}
               sizes="100vw"
               className="hero-slide-img"
             />
@@ -107,9 +108,15 @@ export function HeroCarousel({
                   {s.eyebrow}
                 </span>
               )}
-              <h1 className="hero-title">
-                <Headline text={s.headline} />
-              </h1>
+              {i === index ? (
+                <h1 className="hero-title">
+                  <Headline text={s.headline} />
+                </h1>
+              ) : (
+                <p className="hero-title">
+                  <Headline text={s.headline} />
+                </p>
+              )}
               {s.subheadline && <p className="hero-subtitle">{s.subheadline}</p>}
             </div>
           ))}

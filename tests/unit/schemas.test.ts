@@ -66,4 +66,10 @@ describe('content schema validation', () => {
       expect(result.success).toBe(true);
     }
   });
+
+  it('preserves the German news body when parsing content', async () => {
+    const data = await loadJson('news/frozen-mango.json');
+    expect(data.body.de).toBeTruthy();
+    expect(newsArticleSchema.parse(data).body.de).toBe(data.body.de);
+  });
 });
