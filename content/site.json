@@ -16,14 +16,6 @@
     "logoMarkUrl": "/images/logo/montana-mark.svg"
   },
   "founded": 1985,
-  "parentCompany": {
-    "en": "Maamoun Brothers Group",
-    "ar": "مجموعة إخوان مأمون",
-    "fr": "Groupe Maamoun Brothers",
-    "de": "Maamoun Brothers Group"
-  },
-  "parentUrl": "https://www.maamoungrp.com",
-  "parentSince": 1909,
   "stats": [
     {
       "label": {

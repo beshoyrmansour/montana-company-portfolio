@@ -17,7 +17,6 @@
       "Egyptian frozen food manufacturer",
       "family owned frozen food exporter",
       "vertically integrated frozen vegetables",
-      "Maamoun Group",
       "frozen food factory Egypt"
     ]
   },
@@ -50,10 +49,10 @@
       }
     },
     "subtitle": {
-      "en": "Montana — The United Company for Food Industry — is a family-owned Egyptian frozen food manufacturer with over four decades of expertise. Founded in 1985 and part of the Maamoun Group, we operate a fully integrated supply chain — from our own farms to our 50,000 m² state-of-the-art production facility. Every year, we produce and export more than 35,000 tonnes of premium frozen fruits and vegetables, with 70% of our output serving international markets worldwide.",
-      "ar": "مونتانا — الشركة المتحدة للصناعات الغذائية — شركة عائلية مصرية لتصنيع الأغذية المجمدة بخبرة تمتد لأكثر من أربعة عقود. تأسست عام 1985 وهي إحدى شركات مجموعة مأمون، وتدير سلسلة إمداد متكاملة بالكامل — من مزارعنا الخاصة إلى منشأة إنتاج حديثة بمساحة ٥٠٬٠٠٠ م². ننتج ونصدّر سنوياً أكثر من ٣٥٬٠٠٠ طن من الفواكه والخضراوات المجمدة الفاخرة، ويخدم ٧٠٪ من إنتاجنا الأسواق العالمية حول العالم.",
-      "fr": "Montana — The United Company for Food Industry — est un fabricant égyptien familial de surgelés fort de plus de quatre décennies d'expertise. Fondée en 1985 et membre du Groupe Maamoun, l'entreprise opère une chaîne d'approvisionnement entièrement intégrée — de nos propres fermes à notre site de production ultramoderne de 50 000 m². Chaque année, nous produisons et exportons plus de 35 000 tonnes de fruits et légumes surgelés premium, dont 70 % à destination des marchés internationaux.",
-      "de": "Montana — The United Company for Food Industry — ist ein familiengeführter ägyptischer Tiefkühlkost-Hersteller mit über vier Jahrzehnten Erfahrung. Gegründet 1985 und Teil der Maamoun Group, betreiben wir eine vollständig integrierte Lieferkette — von unseren eigenen Feldern bis zu unserer hochmodernen 50.000 m² Produktionsanlage. Jedes Jahr produzieren und exportieren wir mehr als 35.000 Tonnen Premium-Tiefkühlobst und -gemüse, wobei 70% unserer Produktion internationale Märkte weltweit bedienen."
+      "en": "Montana — The United Company for Food Industry — is a family-owned Egyptian frozen food manufacturer with over four decades of expertise. Founded in 1985, we operate a fully integrated supply chain — from our own farms to our 50,000 m² state-of-the-art production facility. Every year, we produce and export more than 35,000 tonnes of premium frozen fruits and vegetables, with 70% of our output serving international markets worldwide.",
+      "ar": "مونتانا — الشركة المتحدة للصناعات الغذائية — شركة عائلية مصرية لتصنيع الأغذية المجمدة بخبرة تمتد لأكثر من أربعة عقود. تأسست عام 1985 وتدير سلسلة إمداد متكاملة بالكامل — من مزارعنا الخاصة إلى منشأة إنتاج حديثة بمساحة ٥٠٬٠٠٠ م². ننتج ونصدّر سنوياً أكثر من ٣٥٬٠٠٠ طن من الفواكه والخضراوات المجمدة الفاخرة، ويخدم ٧٠٪ من إنتاجنا الأسواق العالمية حول العالم.",
+      "fr": "Montana — The United Company for Food Industry — est un fabricant égyptien familial de surgelés fort de plus de quatre décennies d'expertise. Fondée en 1985, l'entreprise opère une chaîne d'approvisionnement entièrement intégrée — de nos propres fermes à notre site de production ultramoderne de 50 000 m². Chaque année, nous produisons et exportons plus de 35 000 tonnes de fruits et légumes surgelés premium, dont 70 % à destination des marchés internationaux.",
+      "de": "Montana — The United Company for Food Industry — ist ein familiengeführter ägyptischer Tiefkühlkost-Hersteller mit über vier Jahrzehnten Erfahrung. Gegründet 1985 betreiben wir eine vollständig integrierte Lieferkette — von unseren eigenen Feldern bis zu unserer hochmodernen 50.000 m² Produktionsanlage. Jedes Jahr produzieren und exportieren wir mehr als 35.000 Tonnen Premium-Tiefkühlobst und -gemüse, wobei 70% unserer Produktion internationale Märkte weltweit bedienen."
     },
     "stats": [
       {
@@ -354,49 +353,6 @@
         }
       }
     ]
-  },
-  "parentGroup": {
-    "enabled": true,
-    "eyebrow": {
-      "en": "Part of a larger family",
-      "ar": "جزء من عائلة أكبر",
-      "fr": "Au sein d'un groupe familial",
-      "de": "Teil einer größeren Familie"
-    },
-    "title": {
-      "lead": {
-        "en": "Backed by",
-        "ar": "مدعومة من",
-        "fr": "Soutenue par",
-        "de": "Gestützt von"
-      },
-      "em": {
-        "en": "Maamoun Brothers Group.",
-        "ar": "مجموعة إخوان مأمون.",
-        "fr": "le Groupe Maamoun Brothers.",
-        "de": "Maamoun Brothers Group."
-      }
-    },
-    "body": {
-      "en": "Montana is the frozen-food house of Maamoun Brothers Group, a family enterprise whose roots in Egyptian food trade reach back to 1909. Affiliated in 1985, Montana grew into a market leader in frozen vegetables and fruits — with more than a century of the group's sourcing relationships, scale and standards behind every pallet we ship.",
-      "ar": "مونتانا هي ذراع الأغذية المجمدة لمجموعة إخوان مأمون، وهي مؤسسة عائلية تمتد جذورها في تجارة الأغذية المصرية إلى عام 1909. تأسّست عام 1985 وأصبحت رائدة في إنتاج الخضراوات والفواكه المجمدة — ويقف خلف كل شحنة نصدّرها أكثر من قرن من علاقات التوريد والحجم والمعايير.",
-      "fr": "Montana est la maison des surgelés du Groupe Maamoun Brothers, une entreprise familiale dont les racines dans le commerce alimentaire égyptien remontent à 1909. Affiliée en 1985, elle est devenue un leader des légumes et fruits surgelés — avec plus d'un siècle de relations d'approvisionnement, d'échelle et d'exigence derrière chaque palette expédiée.",
-      "de": "Montana ist das Tiefkühlhaus der Maamoun Brothers Group, eines Familienunternehmens, dessen Wurzeln im ägyptischen Lebensmittelhandel bis 1909 zurückreichen. 1985 angegliedert, wurde Montana zum Marktführer für tiefgekühltes Gemüse und Obst — mit mehr als einem Jahrhundert an Lieferbeziehungen, Größe und Standards hinter jeder Palette, die wir verschicken."
-    },
-    "logo": "/images/logo/maamoun-grp-green.jpg",
-    "since": "1909",
-    "cta": {
-      "label": {
-        "en": "Visit Maamoun Brothers Group",
-        "ar": "زيارة مجموعة إخوان مأمون",
-        "fr": "Visiter le Groupe Maamoun Brothers",
-        "de": "Maamoun Brothers Group besuchen"
-      },
-      "href": "https://www.maamoungrp.com",
-      "variant": "ghost",
-      "external": true,
-      "icon": "ArrowUpRight"
-    }
   },
   "certifications": {
     "enabled": true,

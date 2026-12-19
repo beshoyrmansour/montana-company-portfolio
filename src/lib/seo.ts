@@ -113,12 +113,6 @@ export function organizationJsonLd(site: Site, locale: Locale): JsonLd {
     telephone: site.contact.office.phones[0],
     email: site.contact.office.email,
     knowsLanguage: [...getAvailableLocales()],
-    parentOrganization: {
-      '@type': 'Organization',
-      name: pick(site.parentCompany, locale),
-      foundingDate: String(site.parentSince),
-      ...(site.parentUrl ? { url: site.parentUrl } : {}),
-    },
     address: [
       {
         '@type': 'PostalAddress',

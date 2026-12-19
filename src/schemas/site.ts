@@ -9,9 +9,6 @@ export const siteSchema = z.object({
     logoMarkUrl: z.string(),
   }),
   founded: z.number().int(),
-  parentCompany: i18nString,
-  parentUrl: z.string().url().optional(),
-  parentSince: z.number().int(),
   stats: z.array(
     z.object({
       label: i18nString,

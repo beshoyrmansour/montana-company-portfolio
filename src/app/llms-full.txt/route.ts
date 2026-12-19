@@ -23,7 +23,7 @@ export const revalidate = 3600; // Re-generate every hour (content changes are r
 /** Rich descriptions for AI agents to understand each page's content and relevance. */
 const PAGE_DESCRIPTIONS: Record<string, string> = {
   '/about':
-    'About Montana — family-owned Egyptian frozen-food exporter since 1985, part of Maamoun Brothers Group (est. 1909). IQF vegetables, fruits, signature molokhia. 50,000m² Qalyub facility, BRCGS and ISO 22000 certified, Halal certified, and compliant with U.S. FDA requirements. Export to 30+ countries in GCC, Middle East, Africa, Europe, Asia, North America. CEO Mohamed Maamoun.',
+    'About Montana — family-owned Egyptian frozen-food exporter since 1985. IQF vegetables, fruits, signature molokhia. 50,000m² Qalyub facility, BRCGS and ISO 22000 certified, Halal certified, and compliant with U.S. FDA requirements. Export to 30+ countries in GCC, Middle East, Africa, Europe, Asia, North America. CEO Mohamed Maamoun.',
   '/catalog':
     'Full product catalog — IQF frozen vegetables (artichoke hearts & quarters, broad beans, broccoli florets, cauliflower, carrots, colcasia/taro, coriander, green beans, mango, mixed vegetables, molokhia leaves, okra, peas, peeled broad beans, pomegranate arils, potato, spinach, strawberry, sweet corn, vine leaves, vegetable soup), fruits. Export-grade B2B pricing. BRCGS and ISO 22000 certified supplier for GCC, Europe, North America, Africa markets.',
   '/news':
@@ -106,7 +106,7 @@ export async function GET(_req: NextRequest): Promise<Response> {
   // ── Site overview (always first) ────────────────────────────────
   lines.push(
     '# Montana Frozen Foods — AI Agent Full Content\n',
-    'Family-owned Egyptian frozen vegetable and fruit exporter since 1985, part of Maamoun Brothers Group (est. 1909). IQF vegetables, fruits, molokhia. BRCGS and ISO 22000 certified. 35,000t annual capacity to 30+ countries.\n',
+    'Family-owned Egyptian frozen vegetable and fruit exporter since 1985. IQF vegetables, fruits, molokhia. BRCGS and ISO 22000 certified. 35,000t annual capacity to 30+ countries.\n',
     'Egyptian frozen food supplier and B2B exporter of IQF frozen vegetables, fruits, and specialty products including molokhia, okra, artichoke, strawberry, broccoli, spinach, sweet corn, mango, pomegranate, vine leaves, and more.',
   );
 

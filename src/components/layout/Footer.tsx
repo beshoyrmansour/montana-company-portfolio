@@ -96,59 +96,6 @@ export async function Footer({ locale }: FooterProps) {
               </p>
             </div>
 
-            {/* Part of — parent group logo */}
-            {site.parentUrl && (
-              <div
-                style={{
-                  display: 'flex',
-                  flexDirection: 'column',
-                  gap: 'var(--space-2)',
-                  alignItems: 'flex-start',
-                }}
-              >
-                <span
-                  style={{
-                    fontSize: 'var(--text-eyebrow)',
-                    textTransform: 'uppercase',
-                    letterSpacing: 'var(--tracking-caps)',
-                    color: 'var(--color-text-subtle)',
-                  }}
-                >
-                  {t('partOf')}
-                </span>
-                <a
-                  href={site.parentUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={pick(site.parentCompany, locale)}
-                  className="transition-opacity hover:!opacity-80"
-                  style={{ display: 'inline-flex', alignItems: 'center', gap: 'var(--space-4)' }}
-                >
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src="/images/logo/maamoun-grp-green.jpg"
-                    alt={pick(site.parentCompany, locale)}
-                    width={302}
-                    height={248}
-                    className="h-20 w-auto rounded-md"
-                    decoding="async"
-                    loading="lazy"
-                  />
-                  <span
-                    style={{
-                      fontSize: 'var(--text-body)',
-                      fontWeight: 600,
-                      lineHeight: 'var(--leading-tight)',
-                      color: 'var(--color-text)',
-                      maxWidth: '16ch',
-                    }}
-                  >
-                    {pick(site.parentCompany, locale)}
-                  </span>
-                </a>
-              </div>
-            )}
-
             {/* Socials */}
             {Object.keys(SOCIAL_ICONS).some((k) => site.social[k as keyof typeof SOCIAL_ICONS]) && (
               <div className="flex gap-2">
